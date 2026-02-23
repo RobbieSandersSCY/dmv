@@ -24,7 +24,9 @@ export async function getPersonsWithLicense() {
 
 /** @returns all persons who do not have a license */
 export async function getPersonsWithoutLicense() {
-  // TODO
+  const sql = `
+    
+  `;
 }
 
 /** @returns all persons with their license attached if they have one */
